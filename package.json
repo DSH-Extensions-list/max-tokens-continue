@@ -1,7 +1,7 @@
 {
   "name": "@local/max-tokens-continue",
   "description": "Auto-continues a turn whose step hit the provider output-token cap, append-only.",
-  "version": "1.1.0-english.20261023.rc5.20261201.1",
+  "version": "1.1.0-english.20261023.rc5.20261201.2",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -16,6 +16,7 @@
     "./package.json": "./package.json"
   },
   "files": [
+    "icon.svg",
     "lib/index.js",
     "cordis.patch.yml",
     "lib/types/**/*.d.ts"
