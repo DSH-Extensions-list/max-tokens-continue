@@ -36,8 +36,8 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.0.4",
-    "@deepseek-ai/dsh-agent": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-llm": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-agent": "0.2.1-rc.2 || 0.2.2-rc.5",
+    "@deepseek-ai/dsh-llm": "0.2.1-rc.2 || 0.2.2-rc.5",
     "@deepseek-ai/schemastery": "~3.18.4"
   },
   "devDependencies": {
@@ -48,6 +48,6 @@
     "build": "node scripts/build.mjs"
   },
   "engines": {
-    "dsh": "0.2.1-rc.2 || 0.2.2-alpha.3 || 0.2.2-rc.3"
+    "dsh": "0.2.1-rc.2 || 0.2.2-alpha.3 || 0.2.2-rc.3 || 0.2.2-rc.5"
   }
 }
